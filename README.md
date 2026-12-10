@@ -1,7 +1,7 @@
 # Emdadul Haque Apu  
 ### 💻 Software Engineer  
 
-_Full-stack software engineer with 3+ years of experience turning complex business requirements into scalable, reliable applications. Focused on delivering enterprise features, building high-performance APIs, optimizing data-intensive systems, and improving engineering workflows from development through deployment._
+_Full-stack software engineer with nearly 4 years of experience building scalable enterprise applications, REST APIs, and microservices with React, Node.js/NestJS, and PostgreSQL, deployed with Docker and Kubernetes._
 
 <p align="left">
   <a href="https://drive.google.com/file/d/1XxYz1sxZTTrG9FNaLDVb3SJdLqAUDsCr/view?usp=drive_link" target="_blank">
@@ -24,8 +24,11 @@ _Full-stack software engineer with 3+ years of experience turning complex busine
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="30" title="Redux"/> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="30" title="Tailwind CSS"/> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" width="30" title="Material UI"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="30" title="Bootstrap"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="30" title="Jest"/> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="30" title="Docker"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" width="30" title="Kubernetes"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="30" title="Azure"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="30" title="Linux"/> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="30" title="Git"/> &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="30" title="GitHub Actions"/>
 
@@ -57,20 +60,22 @@ _Full-stack software engineer with 3+ years of experience turning complex busine
 <summary title="Click to expand / collapse"><b>💼 Experience</b></summary>
 <br>
 
-**Full Stack Developer L2**  
+**Full Stack Engineer L2**  
 **Manush AI Platform LTD**  
 *August 2025 – Present*
 
-- Designed, developed, and delivered 50+ backend modules supporting large-scale enterprise workflows  
+- Delivered 50+ full-stack modules with React and NestJS, supporting large-scale enterprise workflows  
 - Cut PostgreSQL query times by up to 20x on billions of records using indexes and materialized views  
 - Scaled heavy report generation with RabbitMQ background jobs and Redis caching, cutting report time from over 10 minutes to under 30 seconds  
+- Built and maintained 7 microservices on Kubernetes, deploying via a GitHub Actions (CI/CD) pipeline with multi-stage Docker images, Azure Container Registry, and AKS  
 - Implemented Redis-based locking to prevent race conditions for 100+ concurrent users  
 - Built 20+ cron jobs automating background processing, scheduled tasks, and data synchronization  
 - Built a CX support console for data reconciliation issues, reducing developer escalations by 3x  
 - Led feature delivery, code reviews, and technical estimation in Agile sprints while mentoring developers  
 - Built GitHub Actions CI/CD pipelines automating unit testing, end-to-end testing, and deployment  
 - Designed Role-Based Access Control (RBAC) with JWT and cookie-based auth  
-- Built responsive frontends with React, TypeScript, Next.js, Mantine UI, Redux Toolkit, and TanStack Query
+- Built responsive frontends with React, TypeScript, Next.js, Mantine UI, Redux Toolkit, and TanStack Query  
+- Used Claude Code for coding, debugging, and docs; automated PR reviews with a Claude-based CI check
 
 
 **Software Engineer**  
@@ -78,7 +83,7 @@ _Full-stack software engineer with 3+ years of experience turning complex busine
 *January 2023 – August 2025*
 
 - Built a React-NestJS-based SaaS CMS and successfully shipped 3+ client projects using the platform  
-- Built Express REST APIs for 10+ applications with MongoDB schema design and validation  
+- Built Express REST APIs for 10+ applications with PostgreSQL schema design and validation  
 - Cut MongoDB query response times by 40% using indexing and aggregation pipelines  
 - Improved app performance by 40–80% through leaner data fetching and efficient state management  
 - Built reusable UI components with React, Vue, and Next.js across 7+ applications  
@@ -125,7 +130,7 @@ Jahangirnagar University — *Sep 2025 – Dec 2026*
 <summary title="Click to expand / collapse"><b>🛠️ Skills</b></summary>
 <br>
 
-**Language:** JavaScript, TypeScript, SQL, C++
+**Language:** JavaScript, TypeScript, SQL
 
 **Backend:** Node.js, NestJS, Express.js, REST APIs, RabbitMQ, BullMQ
 
@@ -133,9 +138,11 @@ Jahangirnagar University — *Sep 2025 – Dec 2026*
 
 **Frontend:** React, Vue, Next.js, Redux Toolkit, React Hook Form, Formik
 
-**Styling/UI:** Tailwind CSS, Material UI, Mantine UI, Shadcn UI, Bootstrap
+**Styling/UI:** Tailwind CSS, Material UI, Mantine UI
 
-**DevOps/Cloud:** Docker, Kubernetes, Nginx, Git, CI/CD (GitHub Actions), AWS (EC2, S3)
+**Testing:** Jest, Vitest, Supertest
+
+**DevOps/Cloud:** Docker, Kubernetes, Git, GitHub Actions (CI/CD), Azure (AKS, ACR), AWS (EC2, S3), Linux
 
 **Concepts:** Microservices, System Design, OOP
 
@@ -149,7 +156,7 @@ Jahangirnagar University — *Sep 2025 – Dec 2026*
 Fundamentals of CI/CD, IaC, automated deployments, microservices, and DevOps culture.
 
 **Introduction to Containers w/ Docker, Kubernetes & OpenShift** — IBM, *Coursera*  
-Fundamentals of containerization, Kubernetes architecture, and YAML-based deployment of cloud-native applications.
+Fundamentals of containerization, Kubernetes architecture, and YAML-based cloud-native deployment.
 
 </details>
 
