@@ -35,23 +35,23 @@ _Full-stack software engineer with nearly 4 years of experience building scalabl
 <details open>
 <summary title="Click to expand / collapse"><b>🌱 Open Source Contributions</b></summary>
 
-**[Actual](https://github.com/actualbudget/actual)** — Local-first personal finance app (TypeScript · React · SQLite)
+**[Actual](https://github.com/actualbudget/actual)** — Local-first personal finance app *(TypeScript · React · SQLite)*
 
 - [#9238](https://github.com/actualbudget/actual/pull/9238) — Stopped the rule preview from crashing while a regex is being typed
 
-**[React-Grid-Layout](https://github.com/react-grid-layout/react-grid-layout)** — Draggable and resizable grid layout with responsive breakpoints for React (TypeScript · Yarn)
+**[React-Grid-Layout](https://github.com/react-grid-layout/react-grid-layout)** — Draggable and resizable grid layout with responsive breakpoints for React *(TypeScript · Yarn)*
 
 - [#2307](https://github.com/react-grid-layout/react-grid-layout/pull/2307) — Removed an expired Yarn age-gate exemption so every dependency is checked again
 
-**[golevelup/nestjs](https://github.com/golevelup/nestjs)** — Modules and utilities for NestJS applications (TypeScript · NestJS · RabbitMQ)
+**[golevelup/nestjs](https://github.com/golevelup/nestjs)** — Modules and utilities for NestJS applications *(TypeScript · NestJS · RabbitMQ)*
 
 - [#1277](https://github.com/golevelup/nestjs/pull/1277) — Fixed a reconnect loop by creating exchanges on every RabbitMQ channel before binding
 
-**[Argent](https://github.com/software-mansion/argent)** — AI agent toolkit for developing, testing and profiling mobile, web and desktop apps (TypeScript · Node.js)
+**[Argent](https://github.com/software-mansion/argent)** — AI agent toolkit for developing, testing and profiling mobile, web and desktop apps *(TypeScript · Node.js)*
 
 - [#1491](https://github.com/software-mansion/argent/pull/1491) — Validated the profiler's commits dump and stopped a corrupt file from discarding a good cache
 
-**[Better Auth](https://github.com/better-auth/better-auth)** — The most comprehensive authentication framework for TypeScript (TypeScript · WebAuthn)
+**[Better Auth](https://github.com/better-auth/better-auth)** — The most comprehensive authentication framework for TypeScript *(TypeScript · WebAuthn)*
 
 - [#11755](https://github.com/better-auth/better-auth/pull/11755) — Returned 400 instead of 500 when a passkey registration fails verification
 
