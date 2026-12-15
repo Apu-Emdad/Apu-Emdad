@@ -40,17 +40,25 @@ _Full-stack software engineer with nearly 4 years of experience building scalabl
 
 - [#9238](https://github.com/actualbudget/actual/pull/9238) — Stopped the rule preview from crashing while a regex is being typed
 
-**[LibreDB Studio](https://github.com/libredb/libredb-studio)** — Open-source SQL IDE for PostgreSQL, MySQL, MongoDB, Redis and more  
+**[React-Grid-Layout](https://github.com/react-grid-layout/react-grid-layout)** — Draggable and resizable grid layout with responsive breakpoints for React  
+*TypeScript · Yarn*
+
+- [#2307](https://github.com/react-grid-layout/react-grid-layout/pull/2307) — Removed an expired Yarn age-gate exemption so every dependency is checked again
+
+**[golevelup/nestjs](https://github.com/golevelup/nestjs)** — Modules and utilities for NestJS applications  
+*TypeScript · NestJS · RabbitMQ*
+
+- [#1277](https://github.com/golevelup/nestjs/pull/1277) — Fixed a reconnect loop by creating exchanges on every RabbitMQ channel before binding
+
+**[Argent](https://github.com/software-mansion/argent)** — AI agent toolkit for developing, testing and profiling mobile, web and desktop apps  
 *TypeScript · Node.js*
 
-- [#1843](https://github.com/libredb/libredb-studio/pull/1843) — Fixed a misleading classifier log when the LLM effort setting is refused
+- [#1491](https://github.com/software-mansion/argent/pull/1491) — Validated the profiler's commits dump and stopped a corrupt file from discarding a good cache
 
-**[OpsiMate](https://github.com/OpsiMate/OpsiMate)** — Open-source alert management platform for NOC/DevOps teams  
-*TypeScript · Node.js · Express · React · React Query*
+**[Better Auth](https://github.com/better-auth/better-auth)** — The most comprehensive authentication framework for TypeScript  
+*TypeScript · WebAuthn*
 
-- [#1185](https://github.com/OpsiMate/OpsiMate/pull/1185) — Routed all date rendering through one shared, locale-aware formatter  
-- [#1184](https://github.com/OpsiMate/OpsiMate/pull/1184) — Fixed the Integrations count resetting to 0 by deriving it from React Query  
-- [#1198](https://github.com/OpsiMate/OpsiMate/pull/1198) — Returned 404 instead of a false 200 when updating a missing user's role
+- [#11755](https://github.com/better-auth/better-auth/pull/11755) — Returned 400 instead of 500 when a passkey registration fails verification
 
 ➡️ [All merged contributions](https://github.com/pulls?q=is%3Apr+author%3AApu-Emdad+is%3Amerged+-user%3AApu-Emdad)
 
