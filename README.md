@@ -74,9 +74,8 @@ _Full-stack software engineer with nearly 4 years of experience building scalabl
 - Implemented Redis-based locking to prevent race conditions for 100+ concurrent users  
 - Built 20+ cron jobs automating background processing, scheduled tasks, and data synchronization  
 - Built a CX support console for data reconciliation issues, reducing developer escalations by 3x  
-- Led feature delivery, code reviews, and technical estimation in Agile sprints while mentoring developers  
-- Built GitHub Actions CI/CD pipelines automating unit testing, end-to-end testing, and deployment  
-- Designed Role-Based Access Control (RBAC) with JWT and cookie-based auth  
+- Used Sentry and Grafana dashboards to monitor errors and service health  
+- Owned technical specs and design decisions, reviewed code, mentored juniors, and worked with clients  
 - Built responsive frontends with React, TypeScript, Next.js, Mantine UI, Redux Toolkit, and TanStack Query  
 - Used Claude Code for coding, debugging, and docs; automated PR reviews with a Claude-based CI check
 
